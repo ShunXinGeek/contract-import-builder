@@ -1,0 +1,4 @@
+interface:
+  display_name: "合同导入文件生成"
+  short_description: "按编号配对合同原文与简体、繁体译文并验证可导入的合同文件"
+  default_prompt: "用 $contract-import-builder 将这些合同文件配对并生成可导入的 UTF-8 TXT。"
